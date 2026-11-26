@@ -1,0 +1,4 @@
+Python makes small command-line tools easy to build and test.
+Clean code and clear error messages help every team member.
+Small scripts stay reliable when you test normal, empty, and invalid inputs.
+Python tools run anywhere with a pinned environment.
